@@ -1,5 +1,5 @@
-|Week|Mary|Fahed|Ariane|Anthony|
+| Week | Mary | Fahed | Ariane | Anthony |
 |----|:--:|---:|---:|---:|
 |Feb. 27th | Contribute to Wiki | Contribute to Wiki | Contribute to Wiki | Contribute to Wiki |
-|March 13th |  . |  . | . |
-|March 20th | . | . | . |
+|March 13th |  . |  . | . | . |
+|March 20th | . | . | . | . |
